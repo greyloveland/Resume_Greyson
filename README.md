@@ -54,6 +54,7 @@ Proactive, reliable, charismatic, dedicated worker with strong communication ski
 - Machine Learning
 ### Pickleball App
 - Built in Javascript
+- Built in Python
 ### Time Series Data - RNN Model
 - Built in python
 - Random Forrest 
