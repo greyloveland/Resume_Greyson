@@ -1,5 +1,5 @@
 # Greyson Loveland
-435-319-2581	| lovelandgreyson72@gmail.com | LinkedIn 
+
 ## SUMMARY
 Proactive, reliable, charismatic, dedicated worker with strong communication skills which have been refined through many customer service hours. Impressed past employers with teamwork and great attitude. Always looking for an opportunity to improve skills and learn from others. 
 ## EDUCATION
