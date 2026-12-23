@@ -6,10 +6,24 @@ Proactive, reliable, charismatic, dedicated worker with strong communication ski
 •	Master’s degrees in Management Information Systems from Utah State University (2024) (in progress)
 •	Bachelor of Science degree in Information Systems & Analytics from Utah Tech University (2020-2023)
 •	Analytic and Modeling Center
-•	CompTIA Security Plus Certification (CERT)
+•	CompTIA Security Plus Certification (Expires Dec. 2026)
 ## KEY SKILLS
  SQL | Python | Data Analytics | Tableau | Power Query | Data Cleaning | Machine Learning
 ## JOB EXPERIENCE
+## CASS Supervisor - SkyWest Airlines, Maintenance Department (May. 2026 - Current)
+-	Supervisor over 13 employees, where I managed schedules for full time and part-time employees.
+-	Help verify and enhance dashboards that were built by the data analysts
+-	Conducted employee reviews and expectation management
+-	Held training over dashboards, where we discussed good practice, verification process, root causes analysis, and risk analysis
+-	Have effectively communicated with outside agencies including DOD, IOSA and the FAA
+-	Help build and maintain data gathering tools based on goals established by the director group
+## Data Analyst - SkyWest Airlines, Maintenance Department (Aug. 2025 - May 2026)
+-	Develop and maintain Tableau dashboards to visualize aircraft maintenance data, supporting operational decision making and regulatory compliance
+-	Present data findings and Tableau dashboards directly to the FAA, demonstrating ability to communicate complex technical information to federal regulatory authorities
+-	Conduct systems analysis and root cause analysis to identify operational inefficiencies and implement corrective actions within aircraft maintenance operations
+-	Utilize Microsoft Office Suite (Word, Excel, Outlook, Teams) to produce technical documentation, reports, and cross-functional communications
+-	Support database administration and data integrity processes across maintenance operations
+-	Collaborate independently and cross-functionally to deliver accurate, detail-oriented analysis in a fast-paced aviation environment
 ## Loan Officer (FSR) – GoldenWest Credit Union (Apr. 2024 - Current)
 -	Completed risk management when accepting checks and transferring large sums of money that sometimes totaled over 1,000,000 dollars. 
 -	Assisted members with banking needs, helped the credit union by Cross-Selling and Product Promotion which ended with 100’s of dollars in cross sell rewards. 
