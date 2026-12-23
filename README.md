@@ -5,7 +5,7 @@ Proactive, reliable, charismatic, dedicated worker with strong communication ski
 ## EDUCATION
 - Master’s degrees in Management Information Systems from Utah State University (2024-2025)
 - Bachelor of Science degree in Information Systems & Analytics from Utah Tech University (2020-2023)
-- Analytic and Modeling Center
+- Analytic and Modeling Center (Real World Experience while in College)
 - CompTIA Security Plus Certification (Expires Dec. 2026)
 ## KEY SKILLS
  SQL | Python | Data Analytics | Tableau | Power Query | Data Cleaning | Machine Learning
