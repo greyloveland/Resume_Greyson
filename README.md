@@ -12,7 +12,7 @@ Proactive, reliable, charismatic, dedicated worker with strong communication ski
 ## JOB EXPERIENCE
 ## CASS Supervisor - SkyWest Airlines, Maintenance Department (May. 2026 - Current)
 -	Supervisor over 13 employees, where I managed schedules for full time and part-time employees.
--	Help verify and enhance dashboards that were built by the data analysts
+-	Verify and enhance dashboards that were built by the data analysts
 -	Conducted employee reviews and expectation management
 -	Held training over dashboards, where we discussed good practice, verification process, root causes analysis, and risk analysis
 -	Have effectively communicated with outside agencies including DOD, IOSA and the FAA
