@@ -3,10 +3,10 @@
 ## SUMMARY
 Proactive, reliable, charismatic, dedicated worker with strong communication skills which have been refined through many customer service hours. Impressed past employers with teamwork and great attitude. Always looking for an opportunity to improve skills and learn from others. 
 ## EDUCATION
-•	Master’s degrees in Management Information Systems from Utah State University (2024) (in progress)
-•	Bachelor of Science degree in Information Systems & Analytics from Utah Tech University (2020-2023)
-•	Analytic and Modeling Center
-•	CompTIA Security Plus Certification (Expires Dec. 2026)
+- Master’s degrees in Management Information Systems from Utah State University (2024) (in progress)
+- Bachelor of Science degree in Information Systems & Analytics from Utah Tech University (2020-2023)
+- Analytic and Modeling Center
+- CompTIA Security Plus Certification (Expires Dec. 2026)
 ## KEY SKILLS
  SQL | Python | Data Analytics | Tableau | Power Query | Data Cleaning | Machine Learning
 ## JOB EXPERIENCE
