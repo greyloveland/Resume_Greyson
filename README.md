@@ -24,7 +24,7 @@ Proactive, reliable, charismatic, dedicated worker with strong communication ski
 -	Utilize Microsoft Office Suite (Word, Excel, Outlook, Teams) to produce technical documentation, reports, and cross-functional communications
 -	Support database administration and data integrity processes across maintenance operations
 -	Collaborate independently and cross-functionally to deliver accurate, detail-oriented analysis in a fast-paced aviation environment
-## Loan Officer (FSR) – GoldenWest Credit Union (Apr. 2024 - Current)
+## Loan Officer (FSR) – GoldenWest Credit Union (Apr. 2024 - 2025)
 -	Completed risk management when accepting checks and transferring large sums of money that sometimes totaled over 1,000,000 dollars. 
 -	Assisted members with banking needs, helped the credit union by Cross-Selling and Product Promotion which ended with 100’s of dollars in cross sell rewards. 
 -	I have done 1,000’s of dollars in personal, car, and credit card loans tailored to specific customer needs in which will help them further their financial goals. 
